@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+.login-bg {
+    min-height: 100vh;
+    background-color: #1A1021;
+}
+
+.login-card {
+    background-color: #1A1021;
+    border: none;
+    color: #FFFFFF;
+}
+
+.login-card .form-control {
+    background-color: #2A2438;
+    border: 1px solid #5F5F5F;
+    border-radius: 12px;
+    color: #FFFFFF;
+    height: 55px;
+    padding-left: 20px;
+    font-size: 16px;
+}
+
+.login-card .form-control::placeholder {
+    color: #888;
+}
+
+.login-card .form-control:focus {
+    background-color: #2A2438;
+    color: #FFFFFF;
+    border-color: #8B3DFF;
+    box-shadow: 0 0 0 0.25rem rgba(139, 61, 255, 0.25);
+}
+
+.text-secondary-custom {
+    color: #C7C7C7 !important;
+}
+
+.btn-custom {
+    background-color: #8B3DFF;
+    border-color: #8B3DFF;
+    color: white;
+    font-weight: 700;
+    padding: 12px 0;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+.btn-custom:hover {
+    background-color: #742fd6;
+    border-color: #742fd6;
+}
+
+.text-purple {
+    color: #8B3DFF !important;
+}
+
+.text-purple:hover {
+    color: #a96eff !important;
+}
